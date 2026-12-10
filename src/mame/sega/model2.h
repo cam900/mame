@@ -5,8 +5,6 @@
 
 #pragma once
 
-#include "315-5881_crypt.h"
-#include "315-5838_317-0229_comp.h"
 #include "dsb2.h"
 #include "dsbz80.h"
 #include "m2comm.h"
@@ -19,6 +17,8 @@
 #include "cpu/mb86233/mb86233.h"
 #include "cpu/sharc/sharc.h"
 #include "cpu/mb86235/mb86235.h"
+#include "machine/315_5838_317_0229_comp.h"
+#include "machine/315_5881_crypt.h"
 #include "machine/eepromser.h"
 #include "machine/gen_fifo.h"
 #include "machine/i8251.h"

@@ -11,7 +11,6 @@
 
 #include "emu.h"
 #include "zn.h"
-#include "rax.h"
 #include "taito_zm.h"
 #include "taitosnd.h"
 #include "bus/ata/atadev.h"
@@ -28,6 +27,7 @@
 #include "machine/watchdog.h"
 #include "sound/okim6295.h"
 #include "sound/qsound.h"
+#include "sound/rax.h"
 #include "sound/ymf271.h"
 #include "sound/ymopn.h"
 #include "sound/ymz280b.h"

@@ -7,6 +7,7 @@
 
 #include "cpu/powerpc/ppc.h"
 #include "video/poly.h"
+#include "machine/315_5881_crypt.h"
 #include "machine/mpc10x.h"
 #include "machine/eepromser.h"
 #include "machine/i8251.h"
@@ -15,7 +16,6 @@
 #include "machine/timer.h"
 
 #include "315_5649.h"
-#include "315-5881_crypt.h"
 #include "dsb2.h"
 #include "dsbz80.h"
 #include "model3_pci.h"

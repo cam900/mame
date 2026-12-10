@@ -1026,6 +1026,20 @@ end
 
 
 ---------------------------------------------------
+-- Acclaim RAX sound board
+--@src/devices/sound/rax.h,SOUNDS["ACCLAIM_RAX"] = true
+---------------------------------------------------
+
+if SOUNDS["ACCLAIM_RAX"] then
+	files {
+		MAME_DIR .. "src/devices/sound/rax.cpp",
+		MAME_DIR .. "src/devices/sound/rax.h",
+	}
+end
+
+
+
+---------------------------------------------------
 -- Ricoh sample players
 --@src/devices/sound/rf5c68.h,SOUNDS["RF5C68"] = true
 --@src/devices/sound/rf5c400.h,SOUNDS["RF5C400"] = true

@@ -1,7 +1,7 @@
 // license:BSD-3-Clause
 // copyright-holders:David Haywood, Samuel Neves, Peter Wilhelmsen, Morten Shearman Kirkegaard
-#ifndef MAME_SEGA_315_5838_317_0229_COMP_H
-#define MAME_SEGA_315_5838_317_0229_COMP_H
+#ifndef MAME_MACHINE_315_5838_317_0229_COMP_H
+#define MAME_MACHINE_315_5838_317_0229_COMP_H
 
 #pragma once
 
@@ -61,4 +61,4 @@ private:
 	u8 decompress_byte();
 };
 
-#endif // MAME_SEGA_315_5838_317_0229_COMP_H
+#endif // MAME_MACHINE_315_5838_317_0229_COMP_H

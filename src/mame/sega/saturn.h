@@ -5,16 +5,11 @@
 
 #pragma once
 
-#include "315-5881_crypt.h"
-#include "315-5838_317-0229_comp.h"
 #include "saturn_dcc.h"
 #include "saturn_scu.h"
 //#include "saturn_vdp1.h"
 #include "saturn_vdp2.h"
 #include "smpc.h"
-
-#include "bus/generic/slot.h"
-#include "bus/generic/carts.h"
 
 #include "cpu/m68000/m68000.h"
 #include "cpu/sh/sh7604.h"

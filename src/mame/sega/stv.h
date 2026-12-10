@@ -10,10 +10,13 @@
 #include "315_5649.h"
 #include "segabill.h"
 
-#include "rax.h"
-
+#include "bus/generic/slot.h"
+#include "bus/generic/carts.h"
+#include "machine/315_5838_317_0229_comp.h"
+#include "machine/315_5881_crypt.h"
 #include "machine/eepromser.h"
 #include "machine/ticket.h"
+#include "sound/rax.h"
 
 class stv_state : public saturn_state
 {

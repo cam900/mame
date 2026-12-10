@@ -18,7 +18,7 @@
 */
 
 #include "emu.h"
-#include "315-5881_crypt.h"
+#include "315_5881_crypt.h"
 
 #define VERBOSE (0)
 #include "logmacro.h"
@@ -75,13 +75,13 @@ void sega_315_5881_crypt_device::device_start()
 	save_item(NAME(line_buffer_pos));
 	save_item(NAME(line_buffer_size));
 
-	std::string skey = parameter("key");
-	if(!skey.empty())
-		key = strtoll(skey.c_str(), nullptr, 16);
-	else
-	{
-		logerror("%s: Warning: key not provided\n", tag());
-		key = 0;
+		std::string skey = parameter("key");
+		if(!skey.empty())
+			key = strtoll(skey.c_str(), nullptr, 16);
+		else
+		{
+		logerror("Warning: key not provided\n");
+			key = 0;
 	}
 }
 

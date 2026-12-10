@@ -396,7 +396,7 @@ Notes:
 #include "screen.h"
 #include "speaker.h"
 #include "315-6154.h"
-#include "315-5881_crypt.h"
+#include "machine/315_5881_crypt.h"
 #include "machine/eepromser.h"
 #include "machine/x76f100.h"
 #include "machine/nvram.h"

@@ -5957,6 +5957,28 @@ end
 
 ---------------------------------------------------
 --
+--@src/devices/machine/315_5838_317_0229_comp.h,MACHINES["SEGA_315_5838_COMP"] = true
+---------------------------------------------------
+if MACHINES["SEGA_315_5838_COMP"] then
+	files {
+		MAME_DIR .. "src/devices/machine/315_5838_317_0229_comp.cpp",
+		MAME_DIR .. "src/devices/machine/315_5838_317_0229_comp.h",
+	}
+end
+
+---------------------------------------------------
+--
+--@src/devices/machine/315_5881_crypt.h,MACHINES["SEGA_315_5881_CRYPT"] = true
+---------------------------------------------------
+if MACHINES["SEGA_315_5881_CRYPT"] then
+	files {
+		MAME_DIR .. "src/devices/machine/315_5881_crypt.cpp",
+		MAME_DIR .. "src/devices/machine/315_5881_crypt.h",
+	}
+end
+
+---------------------------------------------------
+--
 --@src/devices/machine/am9516.h,MACHINES["AM9516"] = true
 ---------------------------------------------------
 

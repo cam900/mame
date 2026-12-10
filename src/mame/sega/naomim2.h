@@ -6,7 +6,8 @@
 #pragma once
 
 #include "naomibd.h"
-#include "315-5881_crypt.h"
+
+#include "machine/315_5881_crypt.h"
 
 
 class naomi_m2_board : public naomi_board
