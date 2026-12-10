@@ -75,13 +75,13 @@ void sega_315_5881_crypt_device::device_start()
 	save_item(NAME(line_buffer_pos));
 	save_item(NAME(line_buffer_size));
 
-		std::string skey = parameter("key");
-		if(!skey.empty())
-			key = strtoll(skey.c_str(), nullptr, 16);
-		else
-		{
+	std::string skey = parameter("key");
+	if(!skey.empty())
+		key = strtoll(skey.c_str(), nullptr, 16);
+	else
+	{
 		logerror("Warning: key not provided\n");
-			key = 0;
+		key = 0;
 	}
 }
 
